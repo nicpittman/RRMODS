@@ -1,9 +1,12 @@
 {
   "current": {
-    "label": "Studio demo · RRMODS 1.1.0 · bc076c1",
-    "commit": "bc076c1",
+    "label": "Studio demo · RRMODS 1.1.0 · f841b65",
+    "commit": "f841b65",
     "version": "1.1.0",
-    "preview": false
+    "preview": false,
+    "sourceArchive": "source.tar.gz",
+    "sourceUrl": "https://github.com/nicpittman/RRMODS/tree/f841b6516f63605e083b5df60533754bf3290d59",
+    "dirty": false
   },
   "builds": []
 }
